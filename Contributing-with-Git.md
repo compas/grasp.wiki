@@ -13,13 +13,13 @@ GitHub allows changes to be easily merged **upstream** (i.e. to the original rep
 
 To create a fork, navigate to [the CompAS grasp2018 repository](https://github.com/compas/grasp2018) and click on the "Fork" button in the top right corner:
 
-![](https://github.com/mortenpi/grasp/wiki/images/compas-create-fork.png)
+![](https://github.com/compas/grasp2018/wiki/images/compas-create-fork.png)
 
 Once you have create a fork, you can **clone** it (i.e. download it) to your own computer
 with `git clone`. To easily get the URL, click on the green "Clone or download" button
 on your fork:
 
-![](https://github.com/mortenpi/grasp/wiki/images/compas-clone-repo.png)
+![](https://github.com/compas/grasp2018/wiki/images/compas-clone-repo.png)
 
 You are now ready to make changes to the code and **push** (upload) the the changes
 to your own copy of the repository on GitHub.
@@ -38,15 +38,15 @@ from your forked repository to the original repository.
 
 To do that, on your fork, find and select the branch your want to merge with the upstream repository:
 
-![](https://github.com/mortenpi/grasp/wiki/images/compas-select-branch.png)
+![](https://github.com/compas/grasp2018/wiki/images/compas-select-branch.png)
 
 Next, click on the "New pull request" button, to open up an interface to prepare the pull request:
 
-![](https://github.com/mortenpi/grasp/wiki/images/compas-new-pull-request.png)
+![](https://github.com/compas/grasp2018/wiki/images/compas-new-pull-request.png)
 
 The pull request interface will look like this:
 
-![](https://github.com/mortenpi/grasp/wiki/images/compas-open-pull-request.png)
+![](https://github.com/compas/grasp2018/wiki/images/compas-open-pull-request.png)
 
 * Make sure that "base fork" in the top left is `compas/grasp2018`.
 * Make sure that "base" is `master`.
