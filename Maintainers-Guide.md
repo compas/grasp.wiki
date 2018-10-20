@@ -1,5 +1,50 @@
 This page describes how to do various code maintenance related tasks for GRASP.
 
+* [Cloning a pull request](#cloning-a-pull-request)
+* [Creating releases](#creating-releases)
+
+## Cloning a pull request
+
+This describes the procedure to get the version of the code proposed in a _pull request_ onto your own computer so that you could compile and test it.
+
+You need to know the submitter's GitHub username and what they called their branch.
+You can get that information directly from the header of the pull request on GitHub:
+
+![](https://github.com/compas/grasp2018/wiki/images/pull-request-info.png)
+
+The part underlined in red is the user name (`USERNAME` below) and the part underlined in blue is the branch name (`BRANCHNAME` below).
+
+To actually then download their version of the code to your computer, you need to run the following commands (replacing `USERNAME` and `BRANCHNAME` as needed):
+
+```bash
+# Clone the CompAS repository, if you already haven't
+git clone https://github.com/USERNAME/grasp2018.git
+# do this instead if you have SSH keys set up:
+#git clone git@github.com:compas/grasp2018.git
+
+# cd into your local repository
+cd grasp2018
+
+# Add the fork as a separate Git remote
+git remote add USERNAME https://github.com/USERNAME/grasp2018.git
+# do this instead if you have SSH keys set up:
+#git remote add USERNAME git@github.com:USERNAME/grasp2018.git
+
+# Fetch the contents of the forked repository
+git fetch USERNAME
+
+# Checkout the PR branch
+git checkout BRANCHNAME
+
+# After this your worktree (i.e. the files on the disk) should correspond
+# to the code in the pull request. Check this by running
+git status
+git log
+# git status should say "On branch cff/fix-error1" and the log should show
+# the relevant commits.
+```
+
+
 ## Creating releases
 
 This describes the step by step procedure to create a tarball of GRASP based on a version in the Git repository, for submission to CPC for example.
