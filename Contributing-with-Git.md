@@ -11,44 +11,54 @@ The GRASP code is now [version controlled](https://en.wikipedia.org/wiki/Version
 A Git **repository** stores all the source files and the _full history of changes_.
 It can also store multiple versions of the code simultaneously via [**branches**](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell).
 
-The normal workflow involves three separate repositories.
-Two of them are **remote repositories** , hosted on GitHub, and one will be a **local**.
+Working on the code technically involves three different repositories.
+Two of them are **remote repositories** , hosted on GitHub, and one is **local**.
 They are:
 
 1. The official CompAS repository `compas/grasp2018` (https://github.com/compas/grasp2018)
 
    This contains the official version of the source code. It also functions as the project's website. Only the maintainers have direct access to modify the code in this repository.
 
-2. On GitHub you can create a copy of any repository, called a **fork**, that will live under your own user account.
+2. On GitHub you can create a copy of any repository, called a **fork**, that will live under your own user account (unlike the main repository, which lives under the CompAS organization account).
 
    Examples of [forks of the `compas/grasp2018` repository](https://github.com/compas/grasp2018/network/members) are:
 
    - `cffischer/grasp2018`: https://github.com/cffischer/grasp2018
    - `mortenpi/grasp`: https://github.com/mortenpi/grasp
 
-   On the fork, being now your personal, separate copy of the main repository, you can freely make any modifications to code.
+   On the fork, which is your own personal separate copy of the main repository, you can freely make any modifications to the code you wish.
 
-   To incorporate changes on your fork into the main CompAS repository, the maintainers have to **pull** your changes into the main repository. See the ["Proposing changes to the upstream"](#proposing-changes-to-the-upstream) section for more details on this.
+   Once you have updated your version of the code on your fork, you want to incorporate the changes into the main CompAS repository.
+   For that the maintainers have to **pull** your changes into the main repository. See the ["Proposing changes to the upstream"](#proposing-changes-to-the-upstream) section for more details on this.
 
    <!--For more information about forks, including how to create one, see the ["Working on forks"](#working-on-forks) section below.-->
 
-3. Finally, to actually compile and edit the code, and actually make modifications to the repositories, you need a _local copy of the repository_ on your own computer.
+3. Finally, to actually compile and edit the code, including make modifications to the repositories, you need a _local copy of the repository_ on your own computer. You normally interact with the repositories using the `git` command line program on your computer.
 
-   For this you **clone** the remote repository with `git clone` to have a _local_ copy of the whole database on your own computer.
+   To download the remote repository from GitHub to your computer, you **clone** it with `git clone`. This creates a directory which is the _local copy_ of the repository,
+   containing a copy of all the information from the remote repository.
 
-   The modifications you make on your local repository need to be then **pushed** back to the remote repositories living on GitHub.
+   You will then use `git` to modify the code in your local repository.
+   But you then also have to explicitly **push** the changes back to the remote repositories living on GitHub.
 
 So, with that in mind, the basic idea of how to merge your modifications with the offical code is to:
 (1) make your changes locally in your local copy of the repository,
 (2) _push_ your changes to _your fork_ of the main repository,
-and (3) ask the changes to be incorporated into the official repository.
+and (3) ask the maintainers to incorporate the changes into the official repository.
 
-You should now have a basic overview of how to work together with other developers on code with Git and GitHub. The next step is to hop over to the ["Working on forks"](#working-on-forks) section, fork and clone the repository, and get coding!
+This is a very high level overview of how one makes changes to the repository. I suggest you refer back to this as you start playing around with various `git` commands.
 
-Note that this page does not cover basic Git usage (e.g. setup, how to clone a repo, commit changes) -- there are so many good resources already available.
-E.g. for the basics, you might want to start with the 10-minute tutorial on GitHub, "Git Handbook" (https://guides.github.com/introduction/git-handbook/).
-It covers the basic Git commands necessary to get started with Git on your computer.
-For additional resources, see the ["Resources for Git"](#resources-for-git) section at the end of this page.
+But to actually get started with coding:
+
+1. Make sure you have `git` installed on your computer and you are comfortable with the basic operations.
+
+   Note that this page does not cover basic Git usage (e.g. setup, how to clone a repo, commit changes) -- there are so many good resources already available.
+
+   For the basics, you can start with  the 10-minute tutorial on GitHub, "Git Handbook" (https://guides.github.com/introduction/git-handbook/). It covers the basic Git commands necessary to get started with Git on your computer.
+
+   Also, see the ["Resources for Git"](#resources-for-git) section at the end of this page.
+
+2. Once you have `git`, hop over to the ["Working on forks"](#working-on-forks) section, fork and clone the repository, and get coding!
 
 
 ## Working on forks

@@ -1,9 +1,9 @@
 This page describes how to do various code maintenance related tasks for GRASP.
 
-* [Cloning a pull request](#cloning-a-pull-request)
+* [Checking out a pull request](#checking-out-a-pull-request)
 * [Creating releases](#creating-releases)
 
-## Cloning a pull request
+## Checking out a pull request
 
 This describes the procedure to get the version of the code proposed in a _pull request_ onto your own computer so that you could compile and test it.
 
