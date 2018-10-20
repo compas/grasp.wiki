@@ -12,7 +12,7 @@ A Git **repository** stores all the source files and the _full history of change
 It can also store multiple versions of the code simultaneously via [**branches**](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell).
 
 Working on the code technically involves three different repositories.
-Two of them are **remote repositories** , hosted on GitHub, and one is **local**.
+Two of them are **remote repositories**, hosted on GitHub, and one is **local**.
 They are:
 
 1. The official CompAS repository `compas/grasp2018` (https://github.com/compas/grasp2018)
@@ -33,7 +33,7 @@ They are:
 
    <!--For more information about forks, including how to create one, see the ["Working on forks"](#working-on-forks) section below.-->
 
-3. Finally, to actually compile and edit the code, including make modifications to the repositories, you need a _local copy of the repository_ on your own computer. You normally interact with the repositories using the `git` command line program on your computer.
+3. Finally, to actually compile and edit the code, and to modify the code in the repositories, you need a _local copy of the repository_ on your own computer. You normally interact with the repositories using the `git` command line program on your computer.
 
    To download the remote repository from GitHub to your computer, you **clone** it with `git clone`. This creates a directory which is the _local copy_ of the repository,
    containing a copy of all the information from the remote repository.
@@ -53,9 +53,7 @@ But to actually get started with coding:
 1. Make sure you have `git` installed on your computer and you are comfortable with the basic operations.
 
    Note that this page does not cover basic Git usage (e.g. setup, how to clone a repo, commit changes) -- there are so many good resources already available.
-
    For the basics, you can start with  the 10-minute tutorial on GitHub, "Git Handbook" (https://guides.github.com/introduction/git-handbook/). It covers the basic Git commands necessary to get started with Git on your computer.
-
    Also, see the ["Resources for Git"](#resources-for-git) section at the end of this page.
 
 2. Once you have `git`, hop over to the ["Working on forks"](#working-on-forks) section, fork and clone the repository, and get coding!
