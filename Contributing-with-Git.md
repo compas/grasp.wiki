@@ -2,6 +2,10 @@ This page describes the basic workflow for making changes to the code in the [GR
 
 * [Introduction](#introduction)
 * [Working on forks](#working-on-forks)
+* [Example Git usage](#example-git-usage)
+  - [Cloning your repository](#cloning-your-repository)
+  - [Making and pushing a code change](#making-and-pushing-a-code-change)
+  - [Merging changes from the main repository](#merging-changes-from-the-main-repository)
 * [Proposing changes to the upstream](#proposing-changes-to-the-upstream)
 * [Resources for Git](#resources-for-git)
 
