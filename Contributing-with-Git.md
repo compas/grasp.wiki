@@ -246,7 +246,59 @@ The next step would now be to ask the maintainers of the main GRASP repository
 to include your changes in the main repository.
 To do this, you need to open a **pull request** -- see the ["Proposing changes to the upstream"](#proposing-changes-to-the-upstream) for more information.
 
-<!-- ### Updating from main repository -->
+
+### Merging changes from the main repository
+
+It will likely happen that other people's changes have been merged into the main
+`compas/grasp2018` repository as you are working on your own modifications.
+So you will often want to merge your version of the code with the updated _upstream_ version.
+
+In the following, I am assuming the following:
+
+* You are normally working on your own branches and have not made changes to the `master` branch in your local repository.
+* The `origin` remote is set up to point to your fork (i.e. `USERNAME/grasp2018.git`, not `compas/grasp2018.git`). This will be the case if you cloned _your fork_ of the repository. You can verify it by running `git remote -V`.
+
+```
+# Set up the remote for the main repository. In the following I will assume it is
+# called "compas".
+git remote add compas https://github.com/compas/grasp2018.git
+# .. or if you use SSH based authentication:
+git remote add compas git@github.com:compas/grasp2018.git
+
+# Fetch the updates from the remote repository (this does not merge anything yet)
+git fetch compas
+
+# You can look at what changes have been made in the CompAS repository:
+git log compas/master
+git diff compas/master
+
+
+# To merge changes from the CompAS master branch into your current branch you
+# can just call `git pull`. This will usually create a merge commit.
+git pull compas master
+
+# Alternatively, you may want to _rebase_ your changes on top of instead.
+git rebase compas/master
+```
+
+If there are _conflicts_ (i.e. the main repository has changes to the same parts of the code that you are working on), Git will try to help you through that as much as possible. In many cases (e.g. if the changes are in different files or far enough from each other in the same file), Git can do the merges automatically. If it can't, it will let you know and ask you to resolve the conflicts manually before it finishes the merge.
+
+Merging, rebasing and resolving merge conflicts are a non-trivial part of Git usage. Fortunately, the Git book has helpful sections covering these topics:
+
+* Read more about [_merging_ in the Pro Git book (Ch 3.2)](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging). It includes a section on merge conflicts.
+* Read more about [_rebasing_ in the Pro Git book (Ch 3.6)](https://git-scm.com/book/en/v2/Git-Branching-Rebasing).
+* There is more information about merge conflicts in [Ch 7.8 "Advanced Merging"](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_advanced_merging).
+
+<!--```
+# If you have done something to you local master branch, you can reset to the the
+# remote state with `git reset`. But be warned: this will ERASE CHANGES in the
+# working tree.
+git checkout master
+git reset --hard compas/master
+```-->
+
+
+
 
 
 ## Proposing changes to the upstream
