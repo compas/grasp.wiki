@@ -2,5 +2,7 @@
 
 The wiki contains guides:
 
-* [Contributing with Git](https://github.com/compas/grasp2018/wiki/Contributing-with-Git)
-* [Maintainer's guide](https://github.com/compas/grasp2018/wiki/Maintainers-Guide)
+* [Installation](https://github.com/compas/grasp/wiki/installation)
+* [Contributing with Git](https://github.com/compas/grasp/wiki/Contributing-with-Git)
+* [Maintainer's guide](https://github.com/compas/grasp/wiki/Maintainers-Guide)
+
