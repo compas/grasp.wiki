@@ -1,6 +1,6 @@
 To install GRASP you will need at least a Fortran and MPI compiler, and either Make or CMake. For this tutorial, we shall stick to the open-source and freely available `gfortran` and `open-mpi` compilers.
 
-## Mac
+## Mac [work in progress]
 Before you do anything, make sure everything is up to date with `brew update`.  
 
 1. Install gfortran with e.g. the [Homebrew](https://brew.sh/) package manager.  
