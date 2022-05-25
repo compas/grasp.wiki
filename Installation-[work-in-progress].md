@@ -23,3 +23,5 @@ Check version with gfortran --version and optionally define an alias as you see 
 
    If you have a previous installation of open-mpi with brew, then rebuild and reinstall openmpi and its dependencies from source,  
    `brew reinstall openmpi --build-from-source`  
+
+5. Define which Fortran compiler/version mpifort should link to in `/usr/local/Cellar/open-mpi/X.X.X/share/openmpi/mpifort-wrapper-data.txt`. Edit the compiler line to `compiler=gfortran-11`.
